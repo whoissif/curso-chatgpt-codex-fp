@@ -280,7 +280,7 @@ export const recursos: Recurso[] = [
   { grupo: "Documentación oficial de Codex y ChatGPT", t: "AGENTS.md", d: "Instrucciones que Codex lee antes de trabajar, a nivel global o de proyecto.", url: "https://learn.chatgpt.com/docs/agent-configuration/agents-md", comprobado: true },
   { grupo: "Centro de ayuda de OpenAI", t: "Apps (antes «conectores») en ChatGPT", d: "Conectar Drive, Slack, Notion y otros servicios.", url: "https://help.openai.com/en/articles/11487775-connectors-in-chatgpt", comprobado: false },
   { grupo: "Centro de ayuda de OpenAI", t: "Proyectos en ChatGPT", d: "Crear un proyecto, añadir archivos e instrucciones.", url: "https://help.openai.com/en/articles/10169521-projects-in-chatgpt", comprobado: false },
-  { grupo: "Centro de ayuda de OpenAI", t: "Retirada de los GPTs y migración a plugins", d: "Calendario y qué se conserva al pasar un GPT a plugin.", url: "https://help.openai.com/en/articles/20001519", comprobado: false },
+  { grupo: "Centro de ayuda de OpenAI", t: "Retirada de los GPTs y migración a plugins", d: "Calendario de la retirada (11 de diciembre de 2026 para la mayoría) y qué se conserva al pasar un GPT a plugin.", url: "https://help.openai.com/en/articles/20001519", comprobado: false },
   { grupo: "Formación y estándares", t: "OpenAI Academy: Codex for Faculty and Researchers", d: "Guía de la sesión de junio de 2026: convertir materiales de curso en un kit de estudio.", url: "https://academy.openai.com/en/public/clubs/higher-education-05x4z/resources/codex-for-faculty-and-researchers-follow-along-guide-2026-06-09", comprobado: true },
   { grupo: "Formación y estándares", t: "Model Context Protocol (MCP)", d: "Sitio oficial del estándar abierto que hay debajo de los conectores.", url: "https://modelcontextprotocol.io", comprobado: true },
   { grupo: "Formación y estándares", t: "DragApp: MCP server vs connector vs plugin vs skill", d: "Artículo divulgativo (agosto de 2026) con definiciones de los cuatro términos. Es de una empresa que vende servidores MCP.", url: "https://www.dragapp.com/blog/mcp-server-vs-connector-vs-plugin-vs-skill/", comprobado: true },
@@ -288,6 +288,6 @@ export const recursos: Recurso[] = [
 
 export const notasVigencia = [
   "Los «conectores» de ChatGPT se llaman ahora «apps», y desde julio de 2026 el directorio de apps forma parte del directorio de plugins.",
-  "OpenAI está retirando los GPTs personalizados: según su centro de ayuda, se migran a plugins y las cuentas personales ya no pueden crear GPTs nuevos.",
+  "OpenAI retiró los GPTs personalizados el 11 de diciembre de 2026 para la mayoría de las cuentas y espacios de trabajo (los de FedRAMP y los de Enterprise con aplazamiento aprobado tienen plazos posteriores, hasta el 28 de febrero de 2027). Se migran a plugins: las instrucciones pasan a una skill, y las acciones personalizadas no se migran.",
   "«GPT-5» ya no es el modelo más reciente. Usa el modelo que te ofrezcan ChatGPT y Codex en tu cuenta.",
 ];

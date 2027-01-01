@@ -11,7 +11,7 @@ export default function Recursos() {
 
       <section className="bloque aviso">
         <h2>Cambios recientes que afectan al curso</h2>
-        <p className="ayuda">Revisado en noviembre de 2026. Las herramientas de IA cambian deprisa: comprueba la documentación antes de cada edición del curso.</p>
+        <p className="ayuda">Revisado en enero de 2027. Las herramientas de IA cambian deprisa: comprueba la documentación antes de cada edición del curso.</p>
         <ul className="lista-check">{notasVigencia.map((n) => <li key={n}>{n}</li>)}</ul>
       </section>
 
